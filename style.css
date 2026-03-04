@@ -1,0 +1,108 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    /* height:100vh; */
+    background-color:white;
+    color:black;
+    transition: 0.3s;
+}
+#tasklist li {
+    color: black; /* Ensures text is visible in light mode */
+    border-bottom: 1px solid #ddd;
+}
+
+/* Dark Mode Class */
+body.dark-theme {
+    background-color: black;
+    color: white;
+}
+
+body.dark-theme #tasklist li {
+    color: white; /* Ensures text is visible in dark mode */
+    border-bottom: 1px solid #333;
+}
+.main-container{
+    max-width: 600px;
+    margin: 50px auto;
+    padding:20px;
+}
+h2{
+    text-align: center;
+    margin: 20px 0;
+
+}
+
+#tasklist{
+    background-color:#1a1a1a;
+    margin-bottom: 8px;
+    padding:12px 5px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+.delete-btn {
+    background:transparent;
+    /* background-color: #ff4d4d; */
+    color:#ff4d4d;
+    border:1px solid #ff4d4d;
+    transition: 0.3s;
+}
+.delete-btn:hover{
+    background-color: #ff4d4d;
+    color:white;
+}
+/* This is what makes the text look finished */
+.completed {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.5;
+}
+/* Optional: Add a little hover effect to show it's clickable */
+span:hover {
+    color: #555;
+}
+#add {
+    margin-left:10px;
+    background-color: white;
+    color: black;
+    padding :10px;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#taskInput {
+    margin-left :10px;
+    background-color:aliceblue;
+    color:black;
+    width:25%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    outline:none;
+    cursor:pointer;
+}
+#dark_mode {
+    margin-left:10px;
+    background-color: #333;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+#dark_mode:hover {
+    background-color: #555;
+}
+#clearAll {
+    margin-top: 20px;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#clearAll:hover {
+    background-color: #000;
+}
